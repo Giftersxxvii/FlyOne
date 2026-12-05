@@ -8,12 +8,16 @@ Tema personalizado para **MustardOS 2606.0 Andromeda** diseñado por **LoesX**, 
 
 <table>
   <tr>
-    <td>
-      <img src="URL_CAPTURA_1" alt="FlyOne - Vista principal" />
-    </td>
-    <td>
-      <img src="URL_CAPTURA_2" alt="FlyOne - Menú y catálogo" />
-    </td>
+    <td><img src="screenshots/01.png" alt="FlyOne - Vista 1" /></td>
+    <td><img src="screenshots/02.png" alt="FlyOne - Vista 2" /></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td><img src="screenshots/03.png" alt="FlyOne - Vista 3" /></td>
+    <td><img src="screenshots/04.png" alt="FlyOne - Vista 4" /></td>
+    <td><img src="screenshots/05.png" alt="FlyOne - Vista 5" /></td>
   </tr>
 </table>
 
